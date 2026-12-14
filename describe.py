@@ -24,7 +24,7 @@ def featurize(input_df):
     return input_df
 
 
-def describe_data():
+def predict_data():
     con = sqlite3.connect(DB)
 
     cur = con.cursor()
